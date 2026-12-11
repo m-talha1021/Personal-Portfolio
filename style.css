@@ -665,7 +665,7 @@ section {
   display: grid;
 
   grid-template-columns:
-    repeat(auto-fit, minmax(250px, 1fr));
+    repeat(4, 1fr);
 
   gap: 24px;
 
@@ -1064,7 +1064,7 @@ footer {
 
   .projects-grid {
     grid-template-columns:
-      repeat(auto-fit, minmax(230px, 1fr));
+      repeat(4, 1fr);
   }
 
 }
@@ -1129,7 +1129,7 @@ footer {
 
   .projects-grid {
     grid-template-columns:
-      repeat(auto-fit, minmax(210px, 1fr));
+      repeat(2, 1fr);
   }
 
   .skills-grid {
