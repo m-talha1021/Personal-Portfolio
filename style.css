@@ -131,6 +131,32 @@ nav ul li a.active-link::after {
   width: 100%;
 }
 
+/* Download Resume button in the navbar */
+nav ul li a.nav-resume-btn {
+  background: var(--grad);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a.nav-resume-btn::after {
+  display: none;
+}
+
+nav ul li a.nav-resume-btn:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.45);
+}
+
+nav ul li a.nav-resume-btn i {
+  margin-right: 7px;
+}
+
 /* ================= HAMBURGER MENU ================= */
 
 .menu-toggle {
