@@ -1614,3 +1614,18 @@ a {
         color: inherit;
     }
 }
+
+/* Skills section: exactly four cards in one row */
+.skills-grid {
+  grid-template-columns: repeat(4, 1fr) !important;
+  align-items: stretch;
+}
+.skills-grid .skill-card {
+  height: 100%;
+}
+@media (max-width: 992px) {
+  .skills-grid { grid-template-columns: repeat(2, 1fr) !important; }
+}
+@media (max-width: 560px) {
+  .skills-grid { grid-template-columns: 1fr !important; }
+}
