@@ -483,7 +483,7 @@ nav ul li a.nav-resume-btn i {
 /* ================= SECTIONS ================= */
 
 section {
-  padding: 100px 8%;
+  padding: 56px 8%;
   position: relative;
 }
 
@@ -535,7 +535,7 @@ section:not(.hero)::before {
 
   line-height: 1.8;
 
-  margin-bottom: 60px;
+  margin-bottom: 36px;
 }
 
 
