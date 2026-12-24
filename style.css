@@ -484,6 +484,18 @@ nav ul li a.nav-resume-btn i {
 
 section {
   padding: 100px 8%;
+  position: relative;
+}
+
+/* Section break lines */
+section:not(.hero)::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.7), rgba(34, 211, 238, 0.7), transparent);
 }
 
 .section-title {
