@@ -67,7 +67,7 @@ function initChangingLine() {
 
   const titles = [
     "Software Engineer",
-    "Full Stack Developer",
+    "Full-Stack Developer",
     "Web Developer"
   ];
 
