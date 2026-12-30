@@ -13,6 +13,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/4208/4208483.png" type="image/x-icon">
 
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("portfolio-theme") || "dark";
+  </script>
+
   <link rel="stylesheet" href="style.css">
 
 </head>
@@ -38,9 +42,12 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
 
-      <li>
+      <li class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <i class="fa-solid fa-sun"></i>
+        </button>
         <a class="nav-resume-btn" href="https://drive.google.com/uc?export=download&id=1Jyen7cqmDYaxAnuu866ZoIJC3TcuPxqe">
-          <i class="fa-solid fa-download"></i> Download Resume
+          <i class="fa-solid fa-download"></i> Resume
         </a>
       </li>
     </ul>

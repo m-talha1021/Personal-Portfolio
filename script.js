@@ -123,7 +123,34 @@ function initActiveNavigation() {
 
 /* ---------- Start Everything ---------- */
 
+/* ---------- Dark / Light Theme ---------- */
+
+function initThemeToggle() {
+  const toggle = document.getElementById("themeToggle");
+  if (!toggle) return;
+
+  const apply = (theme) => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("portfolio-theme", theme);
+    toggle.innerHTML = theme === "light"
+      ? '<i class="fa-solid fa-moon"></i>'
+      : '<i class="fa-solid fa-sun"></i>';
+    toggle.setAttribute(
+      "aria-label",
+      theme === "light" ? "Switch to dark mode" : "Switch to light mode"
+    );
+  };
+
+  apply(document.documentElement.dataset.theme || "dark");
+
+  toggle.addEventListener("click", () => {
+    apply(document.documentElement.dataset.theme === "light" ? "dark" : "light");
+  });
+}
+
+
 document.addEventListener("DOMContentLoaded", () => {
+  initThemeToggle();
   initMobileMenu();
   initChangingLine();
   initActiveNavigation();

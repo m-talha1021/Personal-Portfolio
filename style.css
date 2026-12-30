@@ -131,16 +131,42 @@ nav ul li a.active-link::after {
   width: 100%;
 }
 
-/* Download Resume button in the navbar */
-nav ul li a.nav-resume-btn {
-  background: var(--grad);
+/* Theme toggle + Resume button in the navbar */
+nav ul li.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.theme-toggle {
+  background: none;
+  border: 0;
+  padding: 4px;
+  cursor: pointer;
   color: #fff;
-  padding: 10px 20px;
-  border-radius: 999px;
-  font-weight: 600;
+  font-size: 21px;
+  line-height: 1;
+  transition: opacity 0.2s ease;
+}
+
+.theme-toggle:hover {
+  opacity: 0.8;
+}
+
+nav ul li a.nav-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(167, 139, 250, 0.55);
+  color: #c4b5fd;
+  padding: 12px 24px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
   white-space: nowrap;
-  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.35);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 nav ul li a.nav-resume-btn::after {
@@ -148,13 +174,62 @@ nav ul li a.nav-resume-btn::after {
 }
 
 nav ul li a.nav-resume-btn:hover {
-  color: #fff;
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.45);
+  color: #ddd6fe;
+  background: rgba(139, 92, 246, 0.16);
 }
 
-nav ul li a.nav-resume-btn i {
-  margin-right: 7px;
+/* Light theme */
+html[data-theme="light"] {
+  --bg: #f4f6fb;
+  --bg-soft: #ffffff;
+  --surface: rgba(15, 23, 42, 0.04);
+  --surface-2: rgba(15, 23, 42, 0.07);
+  --border: rgba(15, 23, 42, 0.10);
+  --text: #0f172a;
+  --muted: #475569;
+  --muted-2: #64748b;
+}
+
+html[data-theme="light"] nav {
+  background: rgba(244, 246, 251, 0.85);
+  border-bottom-color: rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme="light"] nav ul li a {
+  color: #1e293b;
+}
+
+html[data-theme="light"] .theme-toggle {
+  color: #0f172a;
+}
+
+html[data-theme="light"] nav ul li a.nav-resume-btn {
+  color: #7c3aed;
+  border-color: rgba(124, 58, 237, 0.45);
+  background: rgba(139, 92, 246, 0.07);
+}
+
+html[data-theme="light"] .glass-card,
+html[data-theme="light"] .skill-card,
+html[data-theme="light"] .project-card,
+html[data-theme="light"] .timeline-content,
+html[data-theme="light"] .profile-card,
+html[data-theme="light"] .contact-card {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.09);
+  box-shadow: 0 18px 45px -24px rgba(15, 23, 42, 0.25);
+}
+
+html[data-theme="light"] .secondary-btn {
+  color: #1e293b;
+}
+
+html[data-theme="light"] .project-links a.source-link {
+  color: #1e293b;
+}
+
+html[data-theme="light"] .project-links a.live-link {
+  color: #7c3aed;
 }
 
 /* ================= HAMBURGER MENU ================= */
