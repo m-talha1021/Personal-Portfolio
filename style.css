@@ -1844,3 +1844,24 @@ html[data-theme="light"] .certificate-link {
     font-size: 15px;
   }
 }
+
+/* Light mode readable colors */
+html[data-theme="light"] .tag {
+  color: #6d28d9;
+  background: rgba(139, 92, 246, 0.12);
+  border-color: rgba(124, 58, 237, 0.35);
+}
+
+html[data-theme="light"] nav ul li a:hover,
+html[data-theme="light"] nav ul li a.active-link {
+  color: #6d28d9 !important;
+}
+
+html[data-theme="light"] .info-list div {
+  color: #334155;
+}
+
+html[data-theme="light"] .skill-card i,
+html[data-theme="light"] .contact-card i {
+  color: #6d28d9;
+}
