@@ -140,14 +140,20 @@ nav ul li.nav-actions {
 }
 
 .theme-toggle {
-  background: none;
-  border: 0;
-  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 13px;
+  padding: 0;
   cursor: pointer;
   color: #fff;
-  font-size: 21px;
+  font-size: 20px;
   line-height: 1;
-  transition: opacity 0.2s ease;
+  transition: background 0.2s ease, opacity 0.2s ease;
 }
 
 .theme-toggle:hover {
@@ -201,6 +207,8 @@ html[data-theme="light"] nav ul li a {
 
 html[data-theme="light"] .theme-toggle {
   color: #0f172a;
+  background: rgba(15, 23, 42, 0.05);
+  border-color: rgba(15, 23, 42, 0.12);
 }
 
 html[data-theme="light"] nav ul li a.nav-resume-btn {
