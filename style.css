@@ -1727,3 +1727,111 @@ a {
 @media (max-width: 560px) {
   .skills-grid { grid-template-columns: 1fr !important; }
 }
+
+/* Experience / Education timeline */
+.resume-section {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.resume-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--text);
+  margin-bottom: 48px;
+}
+
+.resume-heading i {
+  color: #a78bfa;
+  font-size: 0.72em;
+}
+
+.resume-timeline {
+  position: relative;
+  margin-left: 8px;
+  padding-left: 44px;
+  border-left: 1px solid rgba(167, 139, 250, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.resume-item {
+  position: relative;
+}
+
+.resume-item::before {
+  content: '';
+  position: absolute;
+  left: -52px;
+  top: 8px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 0 7px rgba(139, 92, 246, 0.18);
+}
+
+.resume-item h3 {
+  font-size: clamp(26px, 3.5vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.resume-role {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+.resume-desc {
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 680px;
+}
+
+.certificate-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: #a78bfa;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.certificate-link:hover {
+  text-decoration: underline;
+}
+
+html[data-theme="light"] .resume-heading i,
+html[data-theme="light"] .certificate-link {
+  color: #7c3aed;
+}
+
+@media (max-width: 640px) {
+  .resume-timeline {
+    padding-left: 32px;
+    gap: 44px;
+  }
+
+  .resume-item::before {
+    left: -40px;
+  }
+
+  .resume-role {
+    font-size: 16px;
+  }
+
+  .resume-desc {
+    font-size: 15px;
+  }
+}
