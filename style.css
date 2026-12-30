@@ -436,6 +436,7 @@ html[data-theme="light"] .project-links a.live-link {
 .profile-card {
   width: 360px;
   height: 430px;
+  margin-top: -40px;
 
   border-radius: 32px;
 
